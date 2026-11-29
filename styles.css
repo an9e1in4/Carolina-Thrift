@@ -2,7 +2,7 @@
 
 @font-face {
     font-family: "densmore";
-    src: url("/font/densmore.otf") format("truetype");
+    src: url("font/densmore.otf") format("truetype");
     font-weight: normal;
     font-style: normal;
     font-display: swap;;
