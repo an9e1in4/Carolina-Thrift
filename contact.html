@@ -1,0 +1,85 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Carolina Thrift</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+
+<body>
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="nav-brand"><img src="/imgs/thriftlogo.png" alt="carolina thrift logo"></a>
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="/events.html">Events</a></li>
+                <li><a href="/donate.html">Donate</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul> 
+        </nav>
+    </header>
+    <main>
+        <aside>
+            <div class="purpledecal">
+                <img src="/imgs/purpledecal.png" alt="swirly purple decoration">
+            </div>
+        </aside>
+        <section>
+            <h1 class="title2">CONTACT</h1>
+            <div class="card2">
+                <h3 class="contact">Use this contact form to: request a collaboration between our organizations, apply for a role in C-THRIFT, submit a donation collection request, or just send us a message!</h3>
+            </div>
+        </section>
+        <section>
+            <form method="POST" action="#">
+                    <fieldset class="contactform">
+                        <div class="nameform">
+                            <label for="name">Name</label>
+                            <input type="text" id="name">
+                        </div>
+                        <div class="emailform">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="subjectline">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="collab">Collaboration</option>
+                                <option value="apply">Apply</option>
+                                <option value="collect">Collections</option>
+                                <option value="msg">Message</option>
+                            </select>
+                        </div>
+                        <div class="messagebox">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button class="submit" type="submit">submit</button>
+                    </fieldset>
+                </form>
+        </section>
+    </main>
+    <footer>
+        <nav class="socialmedia">
+        <a href="https://www.instagram.com/carolinathriftunc/" aria-label="instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/carolinathriftunc/" aria-label="facebook">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+        </nav>
+    </footer>
+
+    <script src="/navbar.js"></script>
+</body>
